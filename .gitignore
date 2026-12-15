@@ -68,3 +68,4 @@ server-files/client
 server-files/__pycache__/
 server-files/submitters.txt
 *.zip
+build/
